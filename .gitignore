@@ -1,0 +1,16 @@
+cat > .gitignore <<'EOF'
+.DS_Store
+__MACOSX/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.env
+data/
+*.xlsx
+*.docx
+*.pdf
+*.pptx
+*.zip
+EOF
+
