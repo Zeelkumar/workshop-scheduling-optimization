@@ -1,4 +1,0 @@
-pandas
-ortools
-openpyxl
-jupyter
