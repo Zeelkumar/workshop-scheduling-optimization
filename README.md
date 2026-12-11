@@ -92,3 +92,18 @@ Collaborative academic project.
 ### Daily Session Distribution
 ![Daily Sessions](images/daily-sessions.png)
 
+### Workshop Scheduling Optimization
+
+Constraint programming project for automated workshop
+scheduling and resource allocation.
+
+**Highlights:**
+- Scheduled 5 workshops across 7 sessions
+- Allocated 5 facilitators and 5 rooms
+- Zero room and facilitator scheduling conflicts
+- Achieved OPTIMAL solver status for feasibility
+
+**Tools:** Python, Google OR-Tools, Pandas, Excel
+
+[![GitHub](https://img.shields.io/badge/GitHub-View_Project-181717?style=for-the-badge&logo=github)](https://github.com/Zeelkumar/workshop-scheduling-optimization)
+
