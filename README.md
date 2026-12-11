@@ -78,3 +78,17 @@ University of Niagara Falls Canada
 
 Collaborative academic project.
 
+## Scheduling Visualizations
+
+### Workshop Scheduling Timetable
+![Workshop Timetable](images/workshop-timetable.png)
+
+### Facilitator Workload Distribution
+![Facilitator Workload](images/facilitator-workload.png)
+
+### Room Usage
+![Room Usage](images/room-utilization.png)
+
+### Daily Session Distribution
+![Daily Sessions](images/daily-sessions.png)
+
